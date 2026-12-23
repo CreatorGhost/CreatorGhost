@@ -110,11 +110,11 @@ I regularly write deep-dive technical articles on AI systems, distributed archit
 
 ### Recent Publications
 <!-- BLOG-POST-LIST:START -->
+- [Your AI Code Reviewer Reads Files From the Pull Request. Someone Just Used That.](https://medium.com/@creatorghost/your-ai-code-reviewer-reads-files-from-the-pull-request-someone-just-used-that-86e5218d03b8?source=rss-71257e3bbfe------2)
 - [A try/catch Can’t Save You From This Node.js Bug](https://medium.com/@creatorghost/a-try-catch-cant-save-you-from-this-node-js-bug-f57465099f30?source=rss-71257e3bbfe------2)
 - [Your AI Agent Has Four Attack Surfaces. All of Them Are Made of Text.](https://medium.com/@creatorghost/your-ai-agent-has-four-attack-surfaces-all-of-them-are-made-of-text-3941c772f2b5?source=rss-71257e3bbfe------2)
 - [Building A.I.Z.E.N: A Production Multi-Agent RAG Orchestration System](https://medium.com/@creatorghost/building-a-i-z-e-n-a-production-multi-agent-rag-orchestration-system-9fa1af721b25?source=rss-71257e3bbfe------2)
 - [G.A.L.A.C.T.U.S:](https://medium.com/@creatorghost/g-a-l-a-c-t-u-s-73dbb80aba4e?source=rss-71257e3bbfe------2)
-- [Demystifying GPT: A Deep Dive into the Architecture of Modern AI](https://medium.com/analytics-vidhya/demystifying-gpt-a-deep-dive-into-the-architecture-of-modern-ai-5294260bb041?source=rss-71257e3bbfe------2)
 <!-- BLOG-POST-LIST:END -->
 
 ▶️ [**Read all articles on Medium**](https://medium.com/@creatorghost)
