@@ -127,11 +127,11 @@ Creating in-depth technical content on AI, system design, and software engineeri
 
 **Recent Videos:**
 <!-- YOUTUBE:START -->
+- [6 Indian Banks Hit. Was It Really AI? #Shorts](https://www.youtube.com/shorts/lr_ooordfk8)
 - [₹92 Crore Gone From One Indian Bank in 4 Days #Shorts](https://www.youtube.com/shorts/rPF-lZzjHwA)
 - [6 Indian Banks Hit in 12 Days: What Actually Happened &lpar;Security Engineer Explains&rpar;](https://www.youtube.com/watch?v=zfyi5oy5ZPE)
 - [AI Code Review Agent System Design: Real Bugs, No Spam &lpar;Like CodeRabbit&rpar;](https://www.youtube.com/watch?v=-RFMGTQjB4A)
 - [AI Coding Agent System Design: GitHub Issue to Tested PR &lpar;Sandbox, MCP, Evals&rpar;](https://www.youtube.com/watch?v=6GYmf-oNAoM)
-- [AI DevOps Agent System Design: 400 Alerts, 1 Root Cause &lpar;Kubernetes, Kafka, MCP&rpar;](https://www.youtube.com/watch?v=UjioIUEICVI)
 <!-- YOUTUBE:END -->
 
 **Focus Areas:** AI/ML Systems • Distributed Architecture • Cybersecurity • System Design
