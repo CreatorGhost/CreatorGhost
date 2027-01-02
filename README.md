@@ -127,11 +127,11 @@ Creating in-depth technical content on AI, system design, and software engineeri
 
 **Recent Videos:**
 <!-- YOUTUBE:START -->
+- [My Local AI Phoned Home Before I Typed #Shorts](https://www.youtube.com/shorts/thFEAdtUjTQ)
 - [Is Ollama Safe? I Checked What My Local AI Leaks](https://www.youtube.com/watch?v=Jyvr9iod3xw)
 - [AI Agents Deleted Training Data. Nobody Noticed #Shorts](https://www.youtube.com/shorts/6MmnoDu7Izg)
 - [These AI Agents Could Turn Off Their Own Guard #Shorts](https://www.youtube.com/shorts/xU4tn81133o)
 - [861 Fake Attacks on AI Agents. Zero Flagged #Shorts](https://www.youtube.com/shorts/FStl-i_yi8o)
-- [Could Anthropic&#39;s AI Agents Go Rogue? What METR Actually Found](https://www.youtube.com/watch?v=1l92Er2mPv4)
 <!-- YOUTUBE:END -->
 
 **Focus Areas:** AI/ML Systems • Distributed Architecture • Cybersecurity • System Design
